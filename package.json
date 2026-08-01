@@ -1,0 +1,24 @@
+{
+  "name": "codveda-fullstack-internship",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nisha-23-Gandhi/codveda-fullstack-internship.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nisha-23-Gandhi/codveda-fullstack-internship/issues"
+  },
+  "homepage": "https://github.com/Nisha-23-Gandhi/codveda-fullstack-internship#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
